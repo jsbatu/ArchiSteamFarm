@@ -1,0 +1,6 @@
+{
+"IPC": true,
+"IPCInterfaces": [
+"http://0.0.0.0:1242"
+]
+}
